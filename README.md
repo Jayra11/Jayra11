@@ -16,6 +16,9 @@
   > _"Code is poetry, AI is the future, and the cloud is limitless."_
   
   <p>
+    <a href="https://jayra11.github.io/portfolio/">
+      <img src="https://img.shields.io/badge/-Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=00D9FF" alt="Portfolio">
+    </a>
     <a href="https://www.linkedin.com/in/jayasurya-muniraj-724449316/">
       <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn">
     </a>
@@ -182,6 +185,7 @@ I'm always excited to:
 ### 📬 Ways to Reach Me
 
 ```
+🌐 Portfolio  → jayra11.github.io/portfolio/
 💌 Email      → jayasurya1276@gmail.com
 📱 Phone      → +91 9345868441
 💼 LinkedIn   → linkedin.com/in/jayasurya-muniraj-724449316/
@@ -212,13 +216,3 @@ I'm always excited to:
 ## ⚡ Fun Fact
 
 > *"While others sleep, I'm debugging. While others dream, I'm building. Welcome to my corner of the internet where code meets creativity!"*
-
----
-
-### 🎯 Next Stop: Making a Global Impact with AI
-
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="100">
-
-**Thanks for stopping by! Hit that ⭐ if you like what you see!**
-
-</div>
