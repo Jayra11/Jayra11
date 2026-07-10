@@ -7,6 +7,12 @@
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="80">
 </div>
 
+<div align="center">
+  <a href="https://jayra11.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐_View_My_Portfolio-00D9FF?style=for-the-badge&logoColor=white&labelColor=00D9FF" alt="View Portfolio">
+  </a>
+</div>
+
 ---
 
 <div align="center">
@@ -25,8 +31,8 @@
     <a href="https://github.com/jaya-byte12">
       <img src="https://img.shields.io/badge/-GitHub-171515?style=for-the-badge&logo=github&logoColor=white&labelColor=171515" alt="GitHub">
     </a>
-    <a href="https://leetcode.com/u/Jays_12/">
-      <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=FFA116" alt="LeetCode">
+    <a href="https://www.hackerrank.com/profile/jayasurya1276">
+      <img src="https://img.shields.io/badge/-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=00EA64" alt="HackerRank">
     </a>
     <a href="mailto:jayasurya1276@gmail.com">
       <img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Gmail">
@@ -190,7 +196,7 @@ I'm always excited to:
 📱 Phone      → +91 9345868441
 💼 LinkedIn   → linkedin.com/in/jayasurya-muniraj-724449316/
 💻 GitHub     → github.com/jaya-byte12
-🎯 LeetCode   → leetcode.com/u/Jays_12/
+🎯 HackerRank → hackerrank.com/profile/jayasurya1276
 ```
 
 **⬇️ Drop me a message – I'd love to hear from you!**
