@@ -1,6 +1,6 @@
 # 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=35&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Hey+👋+I'm+Jayasurya+M;AI+%7C+Cloud+%7C+Full-Stack;Building+Tomorrow's+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=35&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Hey+👋+I'm+Jayasurya+M;AI+%7C+Cloud+%7C+Full-Stack;Building+systems+that+learn%2C+ship+%26+scale" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -17,9 +17,9 @@
 
 <div align="center">
   
-  ## 🎯 On a Mission to Build Intelligent, Scalable Solutions
+  ## 🎯 AI & Data Science Engineer — Open to Opportunities
   
-  > _"Code is poetry, AI is the future, and the cloud is limitless."_
+  > _"Machine Learning · GenAI Systems · Cloud Architecture"_
   
   <p>
     <a href="https://jayra11.github.io/portfolio/">
@@ -48,20 +48,34 @@
 ## 🚀 Who Am I?
 
 ```
-📍 Status: B.Tech Student | AI & Data Science Enthusiast | Cloud Architect
-🎓 University: VSB College of Engineering Technical Campus, Coimbatore
-💪 Currently: Building AI-powered solutions that scale
-🎯 Next Level: Crafting intelligent systems that solve real-world problems
+📍 Status: Open to full-time & internship roles | ML Engineering | Applied AI | Cloud-native
+🎓 University: V.S.B College of Engineering Technical Campus, Coimbatore
+💪 Currently: Building end-to-end ML pipelines and GenAI products
+🎯 Focus: Data ingestion → model building → cloud deployment
 ```
 
-I'm not just another developer—I'm a **problem solver** obsessed with AI, cloud architecture, and turning ideas into **production-ready solutions**. I believe in writing clean code, designing scalable systems, and never stopping learning.
+I'm a **B.Tech AI & Data Science** graduate-in-progress who builds **end-to-end ML pipelines and GenAI products** — from data ingestion all the way to cloud deployment. Hands-on with **AWS & Azure**, focused on shipping automated, production-ready systems.
 
 ### 🌟 What Drives Me
 
-- **Innovation First** – Always exploring cutting-edge technologies
-- **User Impact** – Every line of code should add real value
+- **Innovation First** – Always exploring cutting-edge GenAI & cloud technologies
+- **User Impact** – Every system I build should solve a real problem
 - **Continuous Growth** – Learning something new every single day
 - **Quality Over Speed** – Excellence in execution is non-negotiable
+
+---
+
+## 💼 Experience
+
+### 🏢 TATA · Applied GenAI
+**Gen AI Powered by Data Analytics**
+
+Supported and moderated image-generation pipelines, reviewing outputs and tuning parameters to keep AI-generated assets at a production-ready quality bar.
+
+### ☁️ Cloud Practice · AWS Solution Architecture
+**Cloud Architecture Design**
+
+Worked through architecture patterns that prioritize API-driven, integrated services over independent components — moving systems from simple server hosting toward complex, automated cloud solutions.
 
 ---
 
@@ -69,25 +83,30 @@ I'm not just another developer—I'm a **problem solver** obsessed with AI, clou
 
 <div align="center">
 
-### 💻 Languages & Frameworks
-| Python | Java | TypeScript | JavaScript |
-|--------|------|-----------|-----------|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+### 💻 Languages
+| Python | Java | SQL | TypeScript |
+|--------|------|-----|-----------|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
 
-### 🏗️ Frontend & Backend
-| React | FastAPI | Node.js | Flask |
-|-------|---------|--------|-------|
-| ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) |
+### 🏗️ Web / API
+| React | FastAPI | Node.js | tRPC |
+|-------|---------|--------|------|
+| ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) | ![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white) |
 
 ### ☁️ Cloud & DevOps
-| Google Cloud | AWS | GitHub Actions | Docker |
-|-------------|-----|----------------|--------|
-| ![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
+| AWS | Microsoft Azure | Cloud Run | Git / GitHub |
+|-----|-----------------|-----------|--------------|
+| ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900) | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) | ![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
-### 🗄️ Databases & Tools
-| SQL | Git | GitHub | JSON |
-|-----|-----|--------|------|
-| ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white) | ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white) |
+### 🤖 ML / GenAI
+| Predictive Modeling | NLP | Gemini LLM | GPT-4o Vision |
+|---------------------|-----|-----------|---------------|
+| ![ML](https://img.shields.io/badge/Predictive%20Modeling-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white) | ![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge&logo=python&logoColor=white) | ![Gemini](https://img.shields.io/badge/Gemini%20LLM-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) | ![GPT-4o](https://img.shields.io/badge/GPT--4o%20Vision-412991?style=for-the-badge&logo=openai&logoColor=white) |
+
+### 🗄️ Databases & Tooling
+| SQL | TiDB | JSON Storage | CI/CD |
+|-----|------|--------------|-------|
+| ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) | ![TiDB](https://img.shields.io/badge/TiDB-EA5514?style=for-the-badge&logo=tidb&logoColor=white) | ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) |
 
 </div>
 
@@ -95,9 +114,30 @@ I'm not just another developer—I'm a **problem solver** obsessed with AI, clou
 
 ## 💎 Showcase Projects
 
-### 🎓 **Jetski SmartHire AI** ⭐ Featured
+### 🧠 **Lumina AI Knowledge Studio** ⭐ Live · RAG + Multi-modal
 <div align="center">
-  <strong>Intelligent Resume Screening Platform</strong>
+  <strong><a href="https://luminastud-njkc7div.manus.space">Full-Stack AI Document Intelligence Platform ↗</a></strong>
+</div>
+
+```
+🎯 Challenge: Extracting instant, accurate answers from large document sets
+✅ Solution: RAG pipeline for context-aware chat & summarization
+```
+
+**Tech Stack:** `React` `Node.js` `tRPC` `TiDB` `S3` `GPT-4o Vision` `Whisper`
+
+**Key Features:**
+- 📄 **Multi-format Support** – Upload and query PDF, DOCX, and TXT files
+- 🔍 **RAG Pipeline** – Context-aware chat and summarization over documents
+- 👁️ **Vision Analysis** – GPT-4o vision for image understanding
+- 🎙️ **Voice Input** – Whisper-powered voice queries
+- ☁️ **Production Deployed** – Live and accessible
+
+---
+
+### 🎓 **Jetski SmartHire AI** ✨ Live · 92%+ Accuracy
+<div align="center">
+  <strong>Cloud-Native Resume Screening Platform</strong>
 </div>
 
 ```
@@ -105,39 +145,26 @@ I'm not just another developer—I'm a **problem solver** obsessed with AI, clou
 ✅ Solution: AI-powered automated screening with 92%+ accuracy
 ```
 
-**Tech Stack:** `TypeScript` `React` `Python` `FastAPI` `Google Gemini LLM` `Google Cloud Run` `GitHub Actions`
+**Tech Stack:** `React` `TypeScript` `FastAPI` `Google Gemini LLM` `Google Cloud Run` `GitHub Actions`
 
 **Key Features:**
 - 🤖 **92%+ Accuracy** – Powered by Google Gemini LLM
-- ⚡ **Real-time Processing** – Instant resume analysis
-- 🚀 **Production Ready** – Deployed on Google Cloud Run
-- 🔄 **CI/CD Pipeline** – Automated testing & deployment via GitHub Actions
+- 🚀 **Production Ready** – Deployed live on Google Cloud Run
+- 🔄 **CI/CD Pipeline** – Fully automated testing & deployment via GitHub Actions
 - 📊 **Scalable Architecture** – API-driven, cloud-native design
-
-**Impact:** Reduces hiring time by 70%, improves candidate quality, saves thousands in recruitment costs.
 
 ---
 
-### 📝 **AI Blogging System** ✨
+## 🎓 Education
+
 <div align="center">
-  <strong>Autonomous Content Generation Engine</strong>
+
+| 🎓 Degree | 🏛️ Institution | 📅 Duration | 📊 Score |
+|---|---|---|---|
+| B.Tech, AI & Data Science | V.S.B College of Engineering Technical Campus, Coimbatore | 2023–2027 | CGPA 8.47 |
+| Higher Secondary Certificate | DK Samy Matric Higher Secondary School, Krishnagiri | 2022–2023 | 76.8% |
+
 </div>
-
-```
-🎯 Challenge: Content creation is time & resource intensive
-✅ Solution: Autonomous AI system that generates complete blog posts
-```
-
-**Tech Stack:** `Python` `LLM Integration` `JSON Storage` `FastAPI`
-
-**Key Features:**
-- 🤖 **Fully Autonomous** – Generates complete blog posts without human intervention
-- 📚 **Structured Storage** – Smart JSON-based data management (no DB required)
-- ⚙️ **Intelligent Pipeline** – From topic selection to publishing
-- 🎨 **Content Quality** – Optimized for engagement and readability
-- 📈 **Scalable** – Handle thousands of posts effortlessly
-
-**Impact:** Enables rapid content creation, perfect for startup blogs, documentation sites, and content marketing.
 
 ---
 
@@ -149,7 +176,7 @@ I'm not just another developer—I'm a **problem solver** obsessed with AI, clou
 |---|---|---|
 | Elite Cloud Computing | **NPTEL** | ✅ Completed |
 | Microsoft Azure Cloud | **Microsoft** | ✅ Completed |
-| Web Development Lead | **VYUGA 2k26** | ✅ Coordinated |
+| Head Coordinator, Web Development | **VYUGA 2k26** | ✅ Coordinated |
 
 </div>
 
@@ -177,13 +204,12 @@ I'm not just another developer—I'm a **problem solver** obsessed with AI, clou
 
 ---
 
-## 💬 Let's Connect & Collaborate!
+## 💬 Let's Build Something Together!
 
-I'm always excited to:
+Open to **full-time and internship roles** in ML engineering, applied AI, and cloud-native product teams. I'm always excited to:
 - 🤝 **Collaborate** on AI/ML projects and innovative solutions
 - 💡 **Discuss** cloud architecture, system design, and best practices
 - 🌱 **Contribute** to open-source projects that make a difference
-- 📚 **Learn** from brilliant minds in the tech community
 - 🚀 **Build** something amazing together!
 
 <div align="center">
@@ -191,12 +217,13 @@ I'm always excited to:
 ### 📬 Ways to Reach Me
 
 ```
-🌐 Portfolio  → jayra11.github.io/portfolio/
-💌 Email      → jayasurya1276@gmail.com
-📱 Phone      → +91 9345868441
-💼 LinkedIn   → linkedin.com/in/jayasurya-muniraj-724449316/
-💻 GitHub     → github.com/Jayra11
-🎯 HackerRank → hackerrank.com/profile/jayasurya1276
+🌐 Portfolio   → jayra11.github.io/portfolio/
+💌 Email       → jayasurya1276@gmail.com
+📱 Phone       → +91 93458 68441
+💼 LinkedIn    → linkedin.com/in/jayasurya-muniraj-724449316/
+💻 GitHub      → github.com/Jayra11
+🎯 HackerRank  → hackerrank.com/profile/jayasurya1276
+📍 Location    → Coimbatore, IN
 ```
 
 **⬇️ Drop me a message – I'd love to hear from you!**
@@ -222,3 +249,7 @@ I'm always excited to:
 ## ⚡ Fun Fact
 
 > *"While others sleep, I'm debugging. While others dream, I'm building. Welcome to my corner of the internet where code meets creativity!"*
+
+<sub>© 2026 Jayasurya M · status: open to opportunities</sub>
+
+</div>
