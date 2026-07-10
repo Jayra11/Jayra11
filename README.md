@@ -28,7 +28,7 @@
     <a href="https://www.linkedin.com/in/jayasurya-muniraj-724449316/">
       <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn">
     </a>
-    <a href="https://github.com/jaya-byte12">
+    <a href="https://github.com/Jayra11">
       <img src="https://img.shields.io/badge/-GitHub-171515?style=for-the-badge&logo=github&logoColor=white&labelColor=171515" alt="GitHub">
     </a>
     <a href="https://www.hackerrank.com/profile/jayasurya1276">
@@ -39,7 +39,7 @@
     </a>
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=jaya-byte12&color=00D9FF&style=flat-square" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=Jayra11&color=00D9FF&style=flat-square" alt="Profile views">
   
 </div>
 
@@ -159,7 +159,7 @@ I'm not just another developer—I'm a **problem solver** obsessed with AI, clou
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=jaya-byte12&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://github.com/jaya-byte12)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Jayra11&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://github.com/Jayra11)
 
 </div>
 
@@ -195,7 +195,7 @@ I'm always excited to:
 💌 Email      → jayasurya1276@gmail.com
 📱 Phone      → +91 9345868441
 💼 LinkedIn   → linkedin.com/in/jayasurya-muniraj-724449316/
-💻 GitHub     → github.com/jaya-byte12
+💻 GitHub     → github.com/Jayra11
 🎯 HackerRank → hackerrank.com/profile/jayasurya1276
 ```
 
